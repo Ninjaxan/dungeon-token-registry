@@ -1,8 +1,8 @@
 {
   "version": 1,
   "registryVersion": "dungeon-wallet-ibc-routes-2026-07-03",
-  "updatedAt": "2026-10-06T11:09:03.963Z",
-  "expiresAt": "2027-01-04T11:09:03.964Z",
+  "updatedAt": "2026-12-05T01:07:50.053Z",
+  "expiresAt": "2027-03-05T01:07:50.054Z",
   "routes": [
     {
       "source_chain_id": "dungeon-1",
@@ -91,11 +91,27 @@
       "dest_channel_id": "channel-5310",
       "is_active": true,
       "is_preferred": true
+    },
+    {
+      "source_chain_id": "dungeon-1",
+      "dest_chain_id": "phoenix-1",
+      "source_channel_id": "channel-5322",
+      "dest_channel_id": "channel-631",
+      "is_active": true,
+      "is_preferred": true
+    },
+    {
+      "source_chain_id": "phoenix-1",
+      "dest_chain_id": "dungeon-1",
+      "source_channel_id": "channel-631",
+      "dest_channel_id": "channel-5322",
+      "is_active": true,
+      "is_preferred": true
     }
   ],
   "signature": {
     "alg": "ed25519",
     "keyId": "dungeon-wallet-ibc-routes-2026-07-01",
-    "value": "slBkrHYEd6d2oHv+V5WmSD4M4SUqQyRu8joWfLzPzQs8sPeyKUqvdnasDzAq8OVEl/Zj0NQXiOY+LtVLfB84AA=="
+    "value": "u8dEyymrGdkOpEJDQC0HHR+iiEcAVhzT/wROaCj/pQh8y9RZOxgZRGcmGfPIZ+3el0VoewzgNGDiAL693Hj8Dw=="
   }
 }
